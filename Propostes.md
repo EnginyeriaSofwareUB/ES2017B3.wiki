@@ -58,3 +58,10 @@ Infantil abans de perfeccionista (saltar, puja els peus. és més agradable per�
 * * Té diferentes imatges, per quan està ferit, inconsient, ferit, agresiu
 
 
+## Jugabilitat
+Jugabilitat amb el teclat (cursors de nvegació)
+A determinar temos de ronda temps de moviment i temps de atac
+
+
+https://i.imgur.com/Pd6LAY4.jpg
+
