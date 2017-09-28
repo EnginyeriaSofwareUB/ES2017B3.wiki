@@ -4,6 +4,9 @@
 * ocells volan
 * efectes de pluja o cendra d'un volcà
 
+## Mapa
+* Afegir vent (afecta als projectils)
+
 ## Destrucció del mapa
 ### Al moures els personatges
 * [attak](https://www.youtube.com/watch?v=ESkQzX80P54)
