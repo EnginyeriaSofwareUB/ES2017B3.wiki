@@ -68,6 +68,7 @@ A determinar temos de ronda temps de moviment i temps de atac
 
 https://i.imgur.com/Pd6LAY4.jpg
 
+## Altre proposta jugabilitat
 
 Adjunto una altre proposta de jugabilitat amb el teclat i també el HUD sense el terreny
 
