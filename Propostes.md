@@ -62,9 +62,16 @@ Infantil abans de perfeccionista (saltar, puja els peus. és més agradable per�
 
 
 ## Jugabilitat
-Jugabilitat amb el teclat (cursors de nvegació)
+Jugabilitat amb el teclat (cursors de navegació)
 A determinar temos de ronda temps de moviment i temps de atac
 
 
 https://i.imgur.com/Pd6LAY4.jpg
+
+
+Adjunto una altre proposta de jugabilitat amb el teclat i també el HUD sense el terreny
+
+Controls: https://imgur.com/a/r2d1o
+HUD sense terreny: https://imgur.com/a/1XaS0
+Exemple d'inventari d'armes/eines: https://imgur.com/a/bSlDc
 
