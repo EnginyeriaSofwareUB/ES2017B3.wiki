@@ -10,6 +10,8 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 * **Terreny destruïble**: es poden cavar túnels o trinxeres, foradar parets... 
 * Arsenal d'**armes i estris** que has d'anar desbloquejant al llarg de la partida amb punts, o bé fent alguna acció en concret. Descobrint aquestes tecnologies noves, els personatges canviaran la seva indumentària per una més acord amb l'època de les armes de les que disposen.
 * El joc tindrà un sistema de **punts i reptes** que donaran al jugador capacitat per **millorar el seu arsenal**.
+* No només comptarà el matar enemics, sinó que també hi ha un component territorial. Al mapa hi haurà banderes que, quan les tinguis al teu poder, guanyaràs més punts. També es pot implementar un sistema de banderes fixes.  
+* Per poder tenir armes, eines o altres avantatges nous, poden sortir side-quests, com agafar caixes força inaccessibles en el mapa o tal i qual.
 
 ## Regles 
 
