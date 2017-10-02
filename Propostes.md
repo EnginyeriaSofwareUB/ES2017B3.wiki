@@ -78,3 +78,9 @@ HUD sense terreny: https://imgur.com/a/1XaS0
 
 Exemple d'inventari d'armes/eines: https://imgur.com/a/bSlDc
 
+**Adjunto el disseny del mapa amb les banderes**
+
+Disseny mapa: 
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/LdpqY"><a href="//imgur.com/LdpqY"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
