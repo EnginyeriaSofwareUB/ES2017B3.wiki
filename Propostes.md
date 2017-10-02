@@ -88,7 +88,5 @@ Video del mapa utilitzant unity per poder veure els efectes de moviment,etc..:
 
 https://screencast-o-matic.com/watch/cbQvrAIyXJ
 
-Disseny dels menús:
-
 
 
