@@ -82,5 +82,13 @@ Exemple d'inventari d'armes/eines: https://imgur.com/a/bSlDc
 
 Disseny mapa: 
 
-![](https://imgur.com/a/LdpqY)
+https://imgur.com/a/LdpqY
+
+Video del mapa utilitzant unity:
+
+https://screencast-o-matic.com/watch/cbQvrAIyXJ
+
+Disseny dels menús:
+
+
 
