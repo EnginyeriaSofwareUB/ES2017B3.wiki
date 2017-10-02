@@ -82,7 +82,7 @@ Exemple d'inventari d'armes/eines: https://imgur.com/a/bSlDc
 
 Disseny mapa: 
 
-https://imgur.com/a/LdpqY
+https://i.imgur.com/oja58TB.png
 
 Video del mapa utilitzant unity per poder veure els efectes de moviment,etc..:
 
