@@ -21,3 +21,4 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 *SITUACIÓ INICIAL*
 ![](https://i.imgur.com/ccVERPL.jpg)
 ![](https://i.imgur.com/ei1d1Gk.jpg)
+![](https://i.imgur.com/oja58TB.png)
