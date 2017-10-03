@@ -21,6 +21,8 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 *SITUACIÓ INICIAL*
 ![](https://i.imgur.com/ccVERPL.jpg)
 ![](https://i.imgur.com/ei1d1Gk.jpg)
+![](https://i.imgur.com/d1rcgWh.png)
+
 ![](https://i.imgur.com/oja58TB.png)
 Video del mapa utilitzant unity per poder veure els efectes de moviment,etc..:
 
