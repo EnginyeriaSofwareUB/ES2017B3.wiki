@@ -1,6 +1,6 @@
 **ChSquads** és un joc d'estratègia per torns, que involucra a dos equips de rosegadors en una batalla  a través de la història del món occidental. 
 
-Per guanyar la partida has **d'eliminar tots els membres de l'equip rival**. Per a fer-ho, disposes d'un **petit arsenal d'armes i eines**. Durant la partida, a part de matar els enemics i mantenir viu el teu 'squad', has de preocupar-te de tenir banderes al teu poder.
+Per guanyar la partida has **d'aconseguir totes les banderes que es troben pel mapa**. Per a fer-ho, disposes d'un **petit arsenal d'armes i eines**. Durant la partida, a part de matar els enemics i mantenir viu el teu 'squad', has de preocupar-te de tenir banderes al teu poder.
 Tot seguit, detallem algunes característiques i regles que hem escollit com a guies a l'hora de pensar les concrecions del joc en el seu funcionament i en com s'ha de programar i dissenyar el HUD, el terreny i els personatges.
 
 ## Característiques 
@@ -15,4 +15,4 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 
 * El **número de soldats** de cada equip **pot variar entre 5 i 7**. L'altre equip no té perquè tenir els mateixos que tu; així es poden crear partides més justes. Els soldats tindran un **indicador de vida**, que serà bastant abundant, per fer-los **difícils de matar**. El nivell de vida no afectarà l'estat de forma del soldat.
 * **A cada torn**, el jugador podrà controlar **un membre de la squad**: **moure'l** a través del mapa, i/o **utilitzar un element del seu arsenal**. Si és una arma, tindrà un o dos trets/cops, i un cop efectuats, s'aturarà el temporitzador del torn i tindrà **uns segons fixats per reposicionar el personatge**. Si és una eina, podrà utilitzar-la durant el temps del torn, però pot ser que també estigui limitada a una quantitat d'usos. 
-* Quan un personatge d'un equip agafa una bandera, es torna 'abanderat'. La seva velocitat de moviment es redueix, i es restringeix a atacs cos a cos, exclusivament. Aquest personatge ja no pot agafar més banderes. Quan el matin, la bandera tornarà a la seva posició (eix x) original.
+* Quan un personatge d'un equip agafa una bandera, es torna 'abanderat'. Això afectarà les seves habilitats. Aquest personatge pot agafar més banderes, que en multipliquen l'efecte. Quan el matin, la bandera tornarà a la seva posició (eix x) original / passarà a mans del personatge del seu equip que esculli el contrincant.
