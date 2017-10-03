@@ -18,4 +18,4 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 * Quan un personatge d'un equip agafa una bandera, es torna 'abanderat'. Això afectarà les seves habilitats. Aquest personatge pot agafar més banderes, que en multipliquen l'efecte. Quan el matin, la bandera tornarà a la seva posició (eix x) original / passarà a mans del personatge del seu equip que esculli el contrincant.
 
 *SITUACIÓ INICIAL*
-![](https://imgur.com/a/wQ8rG)
+![](https://i.imgur.com/ccVERPL.jpg)
