@@ -28,6 +28,10 @@ Video del mapa amb unity per poder veure els efectes de moviment, etc..:
 
 https://screencast-o-matic.com/watch/cbQvrAIyXJ
 
+Altres pantalles: 
+
+
+
 Controls: https://imgur.com/a/r2d1o
 
 HUD sense terreny: https://imgur.com/a/1XaS0
