@@ -24,4 +24,7 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 ![](https://i.imgur.com/d1rcgWh.png)
 
 ![](https://i.imgur.com/oja58TB.png)
-Video del mapa amb unity per poder veure els efectes de moviment, etc..: https://screencast-o-matic.com/watch/cbQvrAIyXJ
+Video del mapa amb unity per poder veure els efectes de moviment, etc..: 
+
+https://screencast-o-matic.com/watch/cbQvrAIyXJ
+
