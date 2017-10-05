@@ -38,3 +38,4 @@ HUD sense terreny: https://imgur.com/a/1XaS0
 
 Exemple d'inventari d'armes/eines: https://imgur.com/a/bSlDc
 
+Escenes bàsiques: https://i.imgur.com/Pd6LAY4.jpg
