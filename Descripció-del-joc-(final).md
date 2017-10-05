@@ -33,7 +33,7 @@ https://screencast-o-matic.com/watch/cbQvrAIyXJ
 
 Altres pantalles:
 ![](https://i.imgur.com/rAwiQwv.jpg)
- 
+
 Controls: https://imgur.com/a/r2d1o
 
 HUD sense terreny: https://imgur.com/a/1XaS0
