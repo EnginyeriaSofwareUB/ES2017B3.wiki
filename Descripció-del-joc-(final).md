@@ -32,7 +32,7 @@ Video del mapa amb unity per poder veure els efectes de moviment, etc..:
 https://screencast-o-matic.com/watch/cbQvrAIyXJ
 
 Altres pantalles:
-![](https://i.imgur.com/dMf840c.jpg)
+![](https://i.imgur.com/rAwiQwv.jpg)
  
 Controls: https://imgur.com/a/r2d1o
 
