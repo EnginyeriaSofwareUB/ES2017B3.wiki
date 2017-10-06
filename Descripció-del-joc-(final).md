@@ -36,6 +36,9 @@ Altres pantalles:
 
 Controls: https://imgur.com/a/r2d1o
 
+Base diseny del personatge
+![](https://imgur.com/AZsBZjT)
+
 HUD sense terreny: https://imgur.com/a/1XaS0
 
 Exemple d'inventari d'armes/eines: https://imgur.com/a/bSlDc
