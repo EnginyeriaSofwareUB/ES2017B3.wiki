@@ -11,7 +11,7 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 - Foc a distància: Pistola (Amb angle, controlat pel ratolí)
 - Foc d'Àrea: Granada (Estil semtex + també la pots plantar amb el clic dret)
 - Foc cos a cos i ús com a estri: Pala
-* Al mapa hi haurà banderes que, quan les tinguis al teu poder, guanyaràs més punts. També es pot implementar un sistema de banderes fixes.  
+* Al mapa hi haurà banderes que, quan les tinguis al teu poder, guanyaràs més punts. Les banderes es poden perdre pels límits del mapa, poden aparèixer-ne aleatòriament de noves durant la partida, i són susceptibles als efectes de les armes. 
 * Per poder tenir armes, eines o altres avantatges nous, poden sortir side-quests, com agafar caixes força inaccessibles en el mapa o tal i qual.
 
 ## Regles 
