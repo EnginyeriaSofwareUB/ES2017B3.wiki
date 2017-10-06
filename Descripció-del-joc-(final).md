@@ -8,9 +8,9 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 * **Mapa finit 2D**, d'amplada 50 vegades la d'un dels personatges. Presència de **relleu i estructures** al llarg del terreny, que dónen joc a l'enfrontament i dónen peu a estratègies i jugades en les que s'aprofita el mapa per protegir-se o ser més letal. 
 * **Terreny destruïble**: es poden cavar túnels o trinxeres, foradar parets... *Els límits del mapa no estan barrats*: et pots caure fora del mapa pels costats i per sota.
 * Arsenal d'**armes i estris** per exemple utilitzarà 3 tipus:
--- Foc a distància: Pistola (Amb angle, controlat pel ratolí)
--- Foc d'Àrea: Granada (Estil semtex + també la pots plantar amb el clic dret)
--- Foc cos a cos i ús com a estri: Pala
+- Foc a distància: Pistola (Amb angle, controlat pel ratolí)
+- Foc d'Àrea: Granada (Estil semtex + també la pots plantar amb el clic dret)
+- Foc cos a cos i ús com a estri: Pala
 * Al mapa hi haurà banderes que, quan les tinguis al teu poder, guanyaràs més punts. Les banderes es poden perdre pels límits del mapa, poden aparèixer-ne aleatòriament de noves durant la partida, i són susceptibles als efectes de les armes. 
 * Per poder tenir armes, eines o altres avantatges nous, poden sortir side-quests, com agafar caixes força inaccessibles en el mapa o tal i qual.
 
