@@ -37,10 +37,11 @@ Altres pantalles:
 Controls: https://imgur.com/a/r2d1o
 
 Base diseny del personatge
-![pollastre](https://i.imgur.com/F3IQRwO.jpg)
+![pollastre](https://i.imgur.com/AZsBZjT.jpg) ![pollastre run](https://i.imgur.com/Q6yLvZw.jpg)
 
 HUD sense terreny: https://imgur.com/a/1XaS0
 
 Exemple d'inventari d'armes/eines: https://imgur.com/a/bSlDc
 
 Escenes bàsiques: https://i.imgur.com/Pd6LAY4.jpg
+
