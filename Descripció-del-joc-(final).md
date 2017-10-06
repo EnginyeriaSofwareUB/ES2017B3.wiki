@@ -18,7 +18,7 @@ Tot seguit, detallem algunes característiques i regles que hem escollit com a g
 
 * El **número de soldats** de cada equip **es pot escollir a l'inici de la partida**. Els soldats tindran un **indicador de vida**, que serà bastant abundant, per fer-los **difícils de matar**. El nivell de vida no afectarà l'estat de forma del soldat.
 * **A cada torn**, el jugador podrà controlar **un membre de la squad**: **moure'l** a través del mapa durant una certa distància, i/o **utilitzar un element del seu arsenal**. Si és una arma, tindrà un o dos trets/cops, i un cop efectuats, s'aturarà el temporitzador del torn i tindrà **uns segons fixats per reposicionar el personatge**. Si és una eina, podrà utilitzar-la durant el temps del torn, però pot ser que també estigui limitada a una quantitat d'usos. 
-* Quan un personatge d'un equip agafa una bandera, es torna 'abanderat'. Això afectarà les seves habilitats. Aquest personatge pot agafar més banderes, que en multipliquen l'efecte. Quan el matin, la bandera tornarà a la seva posició (eix x) original / passarà a mans del personatge del seu equip que esculli el contrincant.
+* Quan un personatge d'un equip agafa una bandera, es torna 'abanderat'. Això afectarà les seves habilitats. Aquest personatge pot agafar més banderes, que en multipliquen l'efecte. Quan el matin, la bandera es quedarà a on hi havia el jugador, esperant a que l'agafin. Si tal com queda el joc queda molt fàcil perquè l'equip que l'ha perdut la pugui recuperar, tampoc passa res: acaben de perdre un membre de l'squad, deixa'ls que es quedin la bandera. 
 
 
 *SITUACIÓ INICIAL*
