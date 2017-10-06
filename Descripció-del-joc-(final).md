@@ -1,4 +1,4 @@
-![pollastre](https://imgur.com/AZsBZjT)**ChSquads** és un joc d'estratègia per torns, que involucra a dos equips de pollastres en una batalla a través de la història del món occidental. 
+**ChSquads** és un joc d'estratègia per torns, que involucra a dos equips de pollastres en una batalla a través de la història del món occidental. 
 
 Per guanyar la partida has **d'aconseguir totes les banderes que es troben pel mapa** o eliminar tot l'enemic. Per a fer-ho, disposes d'un **petit arsenal d'armes i eines**. Durant la partida, a part de matar els enemics i mantenir viu el teu 'squad', has de preocupar-te de tenir banderes al teu poder.
 Tot seguit, detallem algunes característiques i regles que hem escollit com a guies a l'hora de pensar les concrecions del joc en el seu funcionament i en com s'ha de programar i dissenyar el HUD, el terreny i els personatges.
@@ -37,7 +37,7 @@ Altres pantalles:
 Controls: https://imgur.com/a/r2d1o
 
 Base diseny del personatge
-![](https://imgur.com/AZsBZjT)
+![pollastre](https://i.imgur.com/F3IQRwO.jpg)
 
 HUD sense terreny: https://imgur.com/a/1XaS0
 
