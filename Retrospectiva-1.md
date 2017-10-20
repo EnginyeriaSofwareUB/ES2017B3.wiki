@@ -28,3 +28,7 @@ https://drive.google.com/open?id=0BylRxL4h8LUGdHR2c0czZWFQTnM
 - Idioma sense unificar
 
 Es conclou que a partir d'aquest sprint, es seguiran més els procediments d'agile i scrum. Canviarem la comunicació a slack i els daily meetings que puguem fer es faran ben fets. Arreglarem el gitignore o lo que sigui que crea problemes. 
+
+Resultat: 
+https://drive.google.com/open?id=0B2V3JfkPEV2jbG9ibGdGUDlENU0
+(L'Arnau després d'aquest sprint)
