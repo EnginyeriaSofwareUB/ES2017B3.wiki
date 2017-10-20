@@ -31,4 +31,4 @@ Es conclou que a partir d'aquest sprint, es seguiran més els procediments d'agi
 
 Resultat: 
 
-![L'Arnau](https://lh5.googleusercontent.com/cqcPZBNtp18J5KLhw20SzTzald-oMVTgIv_TrzXCcP8HYyK8vkJCE2gksbdaiuD6bZB9rkV-34sqLw0=w1920-h974)
+![Resum](https://lh5.googleusercontent.com/cqcPZBNtp18J5KLhw20SzTzald-oMVTgIv_TrzXCcP8HYyK8vkJCE2gksbdaiuD6bZB9rkV-34sqLw0=w1920-h974)
