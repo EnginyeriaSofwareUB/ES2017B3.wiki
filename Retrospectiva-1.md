@@ -30,5 +30,5 @@ https://drive.google.com/open?id=0BylRxL4h8LUGdHR2c0czZWFQTnM
 Es conclou que a partir d'aquest sprint, es seguiran més els procediments d'agile i scrum. Canviarem la comunicació a slack i els daily meetings que puguem fer es faran ben fets. Arreglarem el gitignore o lo que sigui que crea problemes. 
 
 Resultat: 
-https://drive.google.com/open?id=0B2V3JfkPEV2jbG9ibGdGUDlENU0
-(L'Arnau després d'aquest sprint)
+
+![L'Arnau](https://lh5.googleusercontent.com/cqcPZBNtp18J5KLhw20SzTzald-oMVTgIv_TrzXCcP8HYyK8vkJCE2gksbdaiuD6bZB9rkV-34sqLw0=w1920-h974)
