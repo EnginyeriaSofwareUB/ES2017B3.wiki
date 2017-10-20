@@ -1,3 +1,10 @@
+Reunits, procedim a planejar el nou sprint, tot valorant el que s'ha fet en l'anterior. L'scrum master ha preparat els següents documents:
+
+https://drive.google.com/open?id=0B9r4wYo1QAdsZnNtM0NCTnVZZ28
+
+https://drive.google.com/open?id=0BylRxL4h8LUGdHR2c0czZWFQTnM
+
+
 # Aspectes positius
 
 - Hem aconseguit els objectius
