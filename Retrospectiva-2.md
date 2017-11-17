@@ -7,14 +7,16 @@ https://docs.google.com/document/d/1Z9OXZv6YL1TT4TamhnE_SehGgQaY4mGyD6GUGJuQ580/
 
 - Hem aconseguit els objectius principals i n'hem afegit de més.
 
-- Bona sincronització i organització
+- Bona sincronització i organització.
 
-- Mantenim el bon rotllo
+- Mantenim el bon rotllo.
 
 # Aspectes negatius
 
-- Ens ha sobrat temps
+- Ens ha sobrat temps.
 
-- Reunions encara no prou formals
+- Reunions encara no prou formals.
+
+- No hi ha bona carrega de tasques entre els membres de l'equip.
 
 Es conclou que a partir d'aquest sprint, millorarem la carrega de tasques entre els membres de l'equip.
