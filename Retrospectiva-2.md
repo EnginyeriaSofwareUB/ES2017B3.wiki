@@ -2,6 +2,9 @@ Reunits, procedim a planejar el nou sprint, tot valorant el que s'ha fet en l'an
 
 https://docs.google.com/document/d/1Z9OXZv6YL1TT4TamhnE_SehGgQaY4mGyD6GUGJuQ580/edit?usp=sharing
 
+Burndown chart:
+
+https://drive.google.com/file/d/1NfELXTFB44hY7aT2H2_HIrpNZFaTxiH4/view?usp=sharing
 
 # Aspectes positius
 
