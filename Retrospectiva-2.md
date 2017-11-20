@@ -4,7 +4,7 @@ https://docs.google.com/document/d/1Z9OXZv6YL1TT4TamhnE_SehGgQaY4mGyD6GUGJuQ580/
 
 Burndown chart:
 
-https://drive.google.com/file/d/1NfELXTFB44hY7aT2H2_HIrpNZFaTxiH4/view?usp=sharing
+https://drive.google.com/file/d/1boJaDBV8J7xh1xx9zUz9AKycFzNXG6x2/view?usp=sharing
 
 # Aspectes positius
 
