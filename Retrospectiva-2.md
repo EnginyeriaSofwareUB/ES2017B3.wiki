@@ -22,4 +22,4 @@ https://drive.google.com/file/d/1boJaDBV8J7xh1xx9zUz9AKycFzNXG6x2/view?usp=shari
 
 - No hi ha bona carrega de tasques entre els membres de l'equip.
 
-Es conclou que a partir d'aquest sprint, millorarem la carrega de tasques entre els membres de l'equip.
+Es conclou que a partir d'aquest sprint, millorarem la carrega de tasques entre els membres de l'equip. El responsable serà el Carles, l'actual scrum master.
