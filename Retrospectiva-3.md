@@ -24,4 +24,4 @@ https://drive.google.com/file/d/15tl1gb2HadCMpXFDUt1dxaCx6e2D5eus/view?usp=shari
 
 Es conclou que a partir d'aquest sprint. El responsable serà el Albert Lázaro, l'actual scrum master.
 
-
+![Giifffffffffff](https://media.giphy.com/media/3o6nUUaFJEECM128P6/giphy.gif)
