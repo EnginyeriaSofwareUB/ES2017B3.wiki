@@ -8,19 +8,23 @@ https://drive.google.com/file/d/15tl1gb2HadCMpXFDUt1dxaCx6e2D5eus/view?usp=shari
 
 # Aspectes positius
 
-- Hem aconseguit els objectius principals i n'hem afegit de més.
+- Hem aconseguit els objectius principals i n'hem afegit de més per poder finalitzar el joc.
 
-- Bona sincronització i organització.
+- Bona sincronització i organització alhora d'assignar la feina.
 
 - El David (Designer) ha començat a utilitzar el Unity :dancer:
 
 - Les reunions ja son formals.
 
-- Hem repartit millor les tasques de a implementar.
+- Hem repartit millor les tasques de implementar. D'aquesta manera s'obtenen millors resultats.
+
+- S'han complert les tasques de la retrospectiva anterior satisfactòriament.
 
 # Aspectes negatius
 
 - Ens ha faltat una mica de temps.
+
+- Revisar el joc abans de pujar-lo al github.
 
 Es conclou que a partir d'aquest sprint. El responsable serà el Albert Lázaro, l'actual scrum master.
 
